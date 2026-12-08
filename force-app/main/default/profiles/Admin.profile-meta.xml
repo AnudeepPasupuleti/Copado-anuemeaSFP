@@ -1247,6 +1247,11 @@
     </fieldPermissions>
     <fieldPermissions>
         <editable>true</editable>
+        <field>Contact.test_id__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
         <field>Contact.test_record__c</field>
         <readable>true</readable>
     </fieldPermissions>
@@ -3295,7 +3300,7 @@
         <layout>ConsumptionSchedule-Verbrauchsplan-Layout</layout>
     </layoutAssignments>
     <layoutAssignments>
-        <layout>Contact-Kontaktlayout</layout>
+        <layout>Contact-Formato de contactos</layout>
     </layoutAssignments>
     <layoutAssignments>
         <layout>ContactPointAddress-Contact Point Address Layout</layout>
@@ -5507,6 +5512,10 @@
     <userPermissions>
         <enabled>true</enabled>
         <name>ViewSetup</name>
+    </userPermissions>
+    <userPermissions>
+        <enabled>true</enabled>
+        <name>ViewSetupAuditTrail</name>
     </userPermissions>
     <userPermissions>
         <enabled>true</enabled>

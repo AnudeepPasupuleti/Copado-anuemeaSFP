@@ -7,6 +7,11 @@
     </classAccesses>
     <custom>true</custom>
     <description n1:nil="true" />
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Contact.test_id__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
     <loginHours n1:nil="true" />
     <userLicense>Salesforce</userLicense>
     <userPermissions>
